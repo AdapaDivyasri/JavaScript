@@ -1,0 +1,25 @@
+div{
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+form{
+    height: 200px;
+    width: 300px; 
+    border-radius: 5%;
+    padding: 20px;
+    box-shadow: 0 0 10px gray;
+}
+/* input{
+    color:white;
+} */
+#submit{
+    width: 150px;
+    background-color: rgb(43, 0, 255);
+    color: rgb(246, 246, 249);
+    text-align: center;
+    margin-left: 60px;
+}
